@@ -44,7 +44,7 @@ Quote `STELLAR_NETWORK_PASSPHRASE` in `.env`: it contains spaces and a `;`.
 ## App
 
 ```bash
-git clone https://github.com/plimsoll-protocol/plimsoll-app && cd plimsoll-app
+git clone https://github.com/Anchor-trust/Anchor-trust-plimsoll-app && cd Anchor-trust-plimsoll-app
 npm install
 echo "NEXT_PUBLIC_INDEXER_URL=http://localhost:8080" > apps/web/.env.local   # optional
 npm run dev                         # http://localhost:3000

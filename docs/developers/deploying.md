@@ -47,7 +47,7 @@ Use a paid instance for a reliable poster.
 ## 3. App
 
 **GitHub Pages** (current): the `pages.yml` workflow builds on every push to
-`main` with `NEXT_PUBLIC_BASE_PATH=/plimsoll-app`, deploys, and then fetches
+`main` with `NEXT_PUBLIC_BASE_PATH=/Anchor-trust-plimsoll-app`, deploys, and then fetches
 every page from the live URL. To connect the indexer, set a repository
 variable `NEXT_PUBLIC_INDEXER_URL` (Settings → Secrets and variables →
 Actions → Variables) and re-run the workflow.

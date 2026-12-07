@@ -1,4 +1,4 @@
-# Instructions for coding agents — plimsoll-app
+# Instructions for coding agents — Anchor-trust-plimsoll-app
 
 You are working on the Plimsoll web app and TypeScript SDK. Write complete,
 typed, tested code. No placeholders.

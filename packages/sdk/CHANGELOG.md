@@ -41,4 +41,4 @@ format of [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   (`matchesHash`, `parseBreakdown`).
 - `TESTNET` network configuration for the v0.1 testnet deployment.
 
-[0.1.0]: https://github.com/plimsoll-protocol/plimsoll-app/releases/tag/sdk-v0.1.0
+[0.1.0]: https://github.com/Anchor-trust/Anchor-trust-plimsoll-app/releases/tag/sdk-v0.1.0

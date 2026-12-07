@@ -21,8 +21,8 @@ Before starting, ensure you have the following installed on your machine:
 Clone the monorepo and enter the project directory:
 
 ```bash
-git clone https://github.com/plimsoll-protocol/plimsoll-app.git
-cd plimsoll-app
+git clone https://github.com/plimsoll-protocol/Anchor-trust-plimsoll-app.git
+cd Anchor-trust-plimsoll-app
 ```
 
 ---
@@ -73,7 +73,7 @@ If you have cloned [`plimsoll-indexer`](https://github.com/plimsoll-protocol/pli
 git clone https://github.com/plimsoll-protocol/plimsoll-indexer.git ../plimsoll-indexer
 cd ../plimsoll-indexer
 docker compose up -d
-cd ../plimsoll-app
+cd Anchor-trust/Anchor-trust-plimsoll-app
 ```
 
 ### Option B: Running via Docker command line

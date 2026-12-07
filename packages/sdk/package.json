@@ -21,12 +21,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/plimsoll-protocol/plimsoll-app.git",
+    "url": "git+https://github.com/plimsoll-protocol/Anchor-trust-plimsoll-app.git",
     "directory": "packages/sdk"
   },
-  "homepage": "https://github.com/plimsoll-protocol/plimsoll-app/tree/main/packages/sdk#readme",
+  "homepage": "https://github.com/Anchor-trust/Anchor-trust-plimsoll-app/tree/main/packages/sdk#readme",
   "bugs": {
-    "url": "https://github.com/plimsoll-protocol/plimsoll-app/issues"
+    "url": "https://github.com/Anchor-trust/Anchor-trust-plimsoll-app/issues"
   },
   "publishConfig": {
     "access": "public",

@@ -1,4 +1,4 @@
-# Contributing to Plimsoll app
+# Contributing to Anchor-trust-plimsoll-app
 
 ## Picking up an issue
 

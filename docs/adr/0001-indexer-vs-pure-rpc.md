@@ -5,7 +5,7 @@
 
 ## Context
 
-The Plimsoll app needs to display reserve-coverage data for Stellar-issued
+The Anchor-trust-plimsoll-app needs to display reserve-coverage data for Stellar-issued
 assets. Two approaches were considered:
 
 1. **Pure-RPC**: Read every data point directly from the Soroban contracts over
